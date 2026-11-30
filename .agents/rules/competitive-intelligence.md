@@ -7,7 +7,7 @@ Whenever evaluating SEO performance, ranking benchmarks, competitor tracking, or
 - Every competitor and data point MUST be backed by verified local Singapore evidence (`.sg` domain, live Google Singapore SERP verification, or official EnterpriseSG/SBACC/IPOS registries).
 
 ## 2. The 7 Core Battleground Keywords:
-- `EDG Consultant Singapore` (`/edg-grant`)
+- `EDGE Grant Consultant Singapore` (`/edge-grant`)
 - `MRA Consultant Singapore` (`/mra-grant`)
 - `IP Consultant Singapore` (`/ip-consultant`)
 - `Franchise Consultant Singapore` (`/franchise-consultant`)

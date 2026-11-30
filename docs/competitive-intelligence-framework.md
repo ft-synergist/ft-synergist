@@ -22,7 +22,7 @@ FT Synergist is hardwired to achieve and defend **Page 1, Position 1** across al
 
 | # | Pillar Theme / Target Keyword | Dedicated Landing Route | Target ICP & Strategic Mandate |
 | :---: | :--- | :--- | :--- |
-| **1** | **EDG Consultant Singapore** | `/edg-grant` | Enterprise Singapore Enterprise Development Grant (Core Capabilities, Market Access) |
+| **1** | **EDGE Grant Consultant Singapore** | `/edge-grant` | Enterprise Singapore unified EDGE Grant (8 business areas, over 150 activities; succeeded EDG, MRA, and PSG effective 30 September 2026) |
 | **2** | **MRA Consultant Singapore** | `/mra-grant` | Market Readiness Assistance for overseas expansion |
 | **3** | **IP Consultant Singapore** | `/ip-consultant` | IPOS-certified IP strategy, patent/trademark valuation, IP Grow |
 | **4** | **Franchise Consultant Singapore** | `/franchise-consultant` | Franchise systemization, licensing frameworks, regional scaling |

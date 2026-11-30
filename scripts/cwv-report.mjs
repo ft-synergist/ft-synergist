@@ -6,7 +6,7 @@ const API_KEY = process.env.PAGESPEED_API_KEY || process.env.GEMINI_API_KEY;
 
 const TARGET_ROUTES = [
     { name: 'Homepage', path: '/' },
-    { name: 'EDG Consultant', path: '/edg-grant' },
+    { name: 'EDGE Grant Consultant', path: '/edge-grant' },
     { name: 'MRA Consultant', path: '/mra-grant' },
     { name: 'IP Consultant', path: '/ip-consultant' },
     { name: 'Franchise Consultant', path: '/franchise-consultant' },

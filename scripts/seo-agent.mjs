@@ -11,7 +11,7 @@ if (!apiKey) {
 }
 
 const TARGET_KEYWORDS = [
-    "EDG Consultant Singapore",
+    "EDGE Grant Consultant Singapore",
     "MRA Consultant Singapore",
     "IP Consultant Singapore",
     "Franchise Consultant Singapore",
@@ -21,7 +21,7 @@ const TARGET_KEYWORDS = [
 ];
 
 const TARGET_PAGES = [
-    "app/edg-grant/page.tsx",
+    "app/edge-grant/page.tsx",
     "app/mra-grant/page.tsx",
     "app/ip-consultant/page.tsx",
     "app/franchise-consultant/page.tsx",

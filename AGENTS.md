@@ -13,7 +13,7 @@
 ---
 
 ## 2. The 7 Core Pillar Battleground Keywords & Routes
-1. **EDG Consultant Singapore** ➔ `/edg-grant`
+1. **EDGE Grant Consultant Singapore** ➔ `/edge-grant`
 2. **MRA Consultant Singapore** ➔ `/mra-grant`
 3. **IP Consultant Singapore** ➔ `/ip-consultant`
 4. **Franchise Consultant Singapore** ➔ `/franchise-consultant`

@@ -7,7 +7,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: '', priority: 1.0, changeFrequency: 'daily' },
     { path: '/edge-grant', priority: 0.95, changeFrequency: 'weekly' },
     { path: '/business-strategic-planning', priority: 0.9, changeFrequency: 'weekly' },
-    { path: '/edg-grant', priority: 0.85, changeFrequency: 'weekly' },
     { path: '/franchise-consultant', priority: 0.9, changeFrequency: 'weekly' },
     { path: '/ip-consultant', priority: 0.9, changeFrequency: 'weekly' },
     { path: '/internationalisation', priority: 0.9, changeFrequency: 'weekly' },

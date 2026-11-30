@@ -16,6 +16,11 @@ const nextConfig = {
   async redirects() {
     return [
       {
+        source: '/edg-grant',
+        destination: '/edge-grant',
+        permanent: true,
+      },
+      {
         source: '/mra-grant',
         destination: '/internationalisation',
         permanent: true,
@@ -52,12 +57,12 @@ const nextConfig = {
       },
       {
         source: '/expertise/services/team-alignment-and-strategy',
-        destination: '/edg-grant', // ◄─── Upgraded to targeted money page route
+        destination: '/edge-grant', // ◄─── Single-hop to unified EDGE Grant hub (no chain)
         permanent: true,
       },
       {
         source: '/services/team-alignment-and-strategy',
-        destination: '/edg-grant', // ◄─── Injected direct link from GSC logs
+        destination: '/edge-grant', // ◄─── Single-hop to unified EDGE Grant hub (no chain)
         permanent: true,
       },
       {

@@ -3,7 +3,7 @@ import { google } from 'googleapis';
 const SITE_URL = 'sc-domain:ftsynergist.com';
 
 const TARGET_KEYWORDS = [
-    "EDG Consultant Singapore",
+    "EDGE Grant Consultant Singapore",
     "MRA Consultant Singapore",
     "IP Consultant Singapore",
     "Franchise Consultant Singapore",
@@ -13,7 +13,7 @@ const TARGET_KEYWORDS = [
 ];
 
 const TARGET_ANCHORS = {
-    "EDG Consultant Singapore": { anchors: ["edg"], peer: "Creativeans / KCG", tier: "Tier 1/2" },
+    "EDGE Grant Consultant Singapore": { anchors: ["edge"], peer: "Creativeans / KCG", tier: "Tier 1/2" },
     "MRA Consultant Singapore": { anchors: ["mra"], peer: "FT Consulting / Asiawide", tier: "Tier 1" },
     "IP Consultant Singapore": { anchors: ["\\bip\\b"], peer: "FT Consulting", tier: "Tier 1" },
     "Franchise Consultant Singapore": { anchors: ["franchise"], peer: "Astreem / Asiawide / FT Consulting", tier: "Tier 1" },
