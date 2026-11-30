@@ -68,16 +68,13 @@ export default function Home() {
 
           {/* Core Title Narrative */}
           <p className="max-w-3xl mx-auto text-lg text-white sm:text-xl drop-shadow-md leading-relaxed font-normal mb-8">
-            Empowering Singapore and International Enterprises to dominate Asian markets through certified management consulting, Enterprise Development Grant (EDG) &amp; EDGE Grant advisory, AI integration, and defensible IP moats.
+            Empowering Singapore and International Enterprises to dominate Asian markets through certified management consulting, EDGE Grant advisory, AI integration, and defensible IP moats.
           </p>
 
           <div className="flex flex-wrap justify-center items-center gap-3 text-xs sm:text-sm text-gray-300 mb-8">
             <Link href="/edge-grant" className="bg-[#8F801B] hover:bg-[#A08d1e] text-white px-4 py-2 rounded-full border border-[#8F801B] transition-all font-bold shadow-md flex items-center gap-1.5">
               <span>EDGE Grant 2026</span>
               <span className="text-[10px] bg-black/40 text-yellow-300 px-1.5 py-0.5 rounded font-mono uppercase">New</span>
-            </Link>
-            <Link href="/edg-grant" className="bg-white/10 hover:bg-white/20 px-4 py-2 rounded-full border border-white/20 transition-colors font-medium">
-              EDG Grant Advisory
             </Link>
             <Link href="/internationalisation" className="bg-white/10 hover:bg-white/20 px-4 py-2 rounded-full border border-white/20 transition-colors font-medium">
               Internationalisation (EDGE)
