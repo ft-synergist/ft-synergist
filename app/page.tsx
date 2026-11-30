@@ -55,7 +55,7 @@ export default function Home() {
             href="/edge-grant"
             className="inline-flex items-center gap-2 px-4 py-2 mb-6 rounded-full bg-red-950/80 border border-red-800/80 text-red-300 text-xs font-bold uppercase tracking-wider hover:bg-red-900/90 transition-all shadow-lg"
           >
-            <span>⚠️ EnterpriseSG Notice: EDG, MRA &amp; PSG Cease 29 Sept 2026 — Explore EDGE Grant</span>
+            <span>⚠️ Grant Update: EDG, MRA &amp; PSG Ceased 29 Sept 2026 — Explore EDGE Grant</span>
             <ChevronRight className="h-3.5 w-3.5 text-[#C5A017]" />
           </Link>
 
