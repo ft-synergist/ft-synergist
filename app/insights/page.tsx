@@ -91,6 +91,12 @@ export default function InsightsPage() {
           "position": 11,
           "url": "https://www.ftsynergist.com/insights/international-branding-singapore-asean-launchpad",
           "name": "International Branding vs. International Marketing: Using Singapore as an ASEAN Launchpad Under EDGE"
+        },
+        {
+          "@type": "ListItem",
+          "position": 12,
+          "url": "https://www.ftsynergist.com/insights/how-to-franchise-your-business-in-singapore-2027-blueprint",
+          "name": "How to Franchise Your Business in Singapore (2027 Blueprint): 15-Slide Executive Deck"
         }
       ]
     }
@@ -187,6 +193,40 @@ export default function InsightsPage() {
         </div>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-12">
+
+          {/* Item - How to Franchise Your Business in Singapore (2027 Blueprint) 15-Slide Executive Deck */}
+          <div className="flex flex-col group cursor-pointer">
+            <div className="relative aspect-[16/9] bg-neutral-900 mb-4 overflow-hidden rounded-lg shadow-sm border border-neutral-800">
+              <div className="absolute inset-0 bg-gradient-to-br from-neutral-950 via-slate-900 to-red-950/70 flex flex-col items-center justify-center p-6 text-center gap-2">
+                <span className="text-[10px] font-bold uppercase tracking-widest text-[#C5A017] border border-[#8F801B]/60 px-2 py-0.5">
+                  15-Slide Executive Deck · Franchise.sg Companion
+                </span>
+                <span className="text-white font-serif font-bold text-lg leading-snug">
+                  How to Franchise Your Business in Singapore (2027 Blueprint)
+                </span>
+              </div>
+            </div>
+            <span className="text-xs font-semibold text-[#8F801B] uppercase tracking-wider mb-1">
+              Franchisor Blueprint &amp; Expansion Strategy
+            </span>
+            <h3 className="text-xl font-serif font-bold text-gray-900 group-hover:text-[#8F801B] transition-colors leading-snug mb-2">
+              <Link href="/insights/how-to-franchise-your-business-in-singapore-2027-blueprint">
+                How to Franchise Your Business in Singapore (2027 Blueprint): Unit Economics, IP, EDGE Grants &amp; AI
+              </Link>
+            </h3>
+            <p className="text-xs font-serif italic text-gray-400 mb-2">
+              December 2026 · Companion Deck to Franchise.sg Feature (22 Dec)
+            </p>
+            <p className="text-sm text-gray-600 leading-relaxed mb-4 flex-grow">
+              Frederick Tan&apos;s 15-slide widescreen executive deck distilling the 2027 Singapore franchising roadmap: 5 structural hurdles, 4 Competition Act &amp; REIT traps, Q1–Q4 FLAsia 2027 timeline, EDGE Grant co-funding, and Shadow AI guardrails.
+            </p>
+            <Link
+              href="/insights/how-to-franchise-your-business-in-singapore-2027-blueprint"
+              className="inline-flex items-center text-xs font-bold text-[#8F801B] hover:text-gray-900 uppercase tracking-wider"
+            >
+              View &amp; Download 15-Slide Deck <ArrowRight className="ml-1.5 h-3.5 w-3.5" />
+            </Link>
+          </div>
 
           {/* Item - SME Business Continuity Plan (BCP) & EDGE ERM */}
           <div className="flex flex-col group cursor-pointer">
