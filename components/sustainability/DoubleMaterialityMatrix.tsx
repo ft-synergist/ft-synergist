@@ -17,10 +17,10 @@ export function DoubleMaterialityMatrix() {
 
             {/* Axes Labels */}
             <div className="absolute left-2 top-1/2 -translate-y-1/2 -translate-x-1/2 -rotate-90 text-xs text-muted-foreground font-mono tracking-widest uppercase whitespace-nowrap">
-                Financial Materiality (Value Protection)
+                Financial Materiality — Financial Effects
             </div>
             <div className="absolute bottom-2 left-1/2 -translate-x-1/2 text-xs text-muted-foreground font-mono tracking-widest uppercase whitespace-nowrap">
-                Impact Materiality (Value Creation)
+                Impact Materiality — Effects on People &amp; Environment
             </div>
 
             {/* Matrix Content */}
@@ -43,7 +43,7 @@ export function DoubleMaterialityMatrix() {
                     >
                         <div className="absolute inset-0 border-2 border-primary/30 rounded-sm" />
                         <span className="text-sm font-bold text-primary mb-1">STRATEGIC FOCUS</span>
-                        <span className="text-xs text-center text-primary/80">Profit meets Purpose</span>
+                        <span className="text-xs text-center text-primary/80">Commercial &amp; ESG Alignment</span>
 
                         {/* Animated Pulse */}
                         <span className="absolute -top-1 -right-1 flex h-3 w-3">
