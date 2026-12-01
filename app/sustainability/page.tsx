@@ -187,9 +187,24 @@ export default function SustainabilityPage() {
   const [isModalOpen, setIsModalOpen] = useState(false);
   const [selectedService, setSelectedService] = useState<SprintKey>("business-strategy");
 
+  const trackLead = () => {
+    const win =
+      typeof window !== "undefined"
+        ? (window as Window & { gtag?: (...args: unknown[]) => void })
+        : undefined;
+    if (win?.gtag) {
+      win.gtag("event", "generate_lead", {
+        event_category: "engagement",
+        event_label: "sustainability_sprint_booking_click",
+        value: 1,
+      });
+    }
+  };
+
   const openModal = (sprint: SprintKey = "business-strategy") => {
     setSelectedService(sprint);
     setIsModalOpen(true);
+    trackLead();
   };
 
   return (
@@ -289,7 +304,7 @@ export default function SustainabilityPage() {
             Sustainability as Business Strategy, Not Standalone Compliance
           </h2>
           <p className={PILLAR_BODY}>
-            Many Singapore SMEs approach sustainability in response to buyer questionnaires, tender requirements, or supply-chain expectations, only to end up with a static compliance document that adds overhead without improving competitiveness.
+            Many Singapore SMEs approach sustainability in response to buyer questionnaires, tender requirements, or supply-chain expectations. Without a clear commercial strategy, documentation-driven sustainability efforts can add overhead without strengthening competitiveness.
           </p>
           <p className={PILLAR_BODY}>
             FT Synergist is not a compliance-only ESG reporting or carbon-accounting firm. As a management consultancy and{" "}
@@ -492,7 +507,7 @@ export default function SustainabilityPage() {
                         <Link href="/ip-consultant" className="text-[#C5A017] underline hover:text-white transition-colors">
                           IP strategy
                         </Link>
-                        , and Freedom to Operate (FTO) considerations (aligned with FT Synergist&apos;s listings on the IPOS GoBusiness IP Grow directory under Innovation Consultancy and IP Strategy Consulting).
+                        , and Freedom to Operate (FTO) considerations (aligned with FT Synergist&apos;s listings on the IPOS GoBusiness IP Grow directory under Innovation Consultancy and IP Strategy Consulting). Formal FTO searches, patent opinions, and legal advice are undertaken by appropriately qualified specialists where required.
                       </li>
                     </ul>
                   </div>
@@ -746,36 +761,6 @@ export default function SustainabilityPage() {
         />
       </main>
 
-      <CitationFootnotes
-        citations={sustainabilityCitations}
-        title="Official Statutory & Programme Citations"
-        subtitle="Verified against Enterprise Singapore EDGE Grant Sustainability activity pages and the IPOS GoBusiness IP Grow directory."
-      />
-
-      <GeoSemanticAnchors
-        primaryHeading="How does FT Synergist approach Sustainability Strategy and EDGE Grant advisory in Singapore?"
-        primaryDescription={
-          <>
-            Led by Principal Management Consultant Frederick Tan (SS 680:2021-Certified Management Consultant · TÜV SÜD · SCMC-1810-P0236), FT Synergist advises Singapore SMEs as a{" "}
-            <Link
-              href="/sustainability"
-              className="text-white font-semibold underline hover:text-[#8F801B] transition-colors"
-            >
-              Sustainability Consultant Singapore
-            </Link>{" "}
-            across <strong className="text-white">Sustainability Strategy Development</strong> and the strategic/commercial lead-in for{" "}
-            <strong className="text-white">Sustainable Product / Service Development</strong> under Enterprise Singapore&apos;s{" "}
-            <Link
-              href="/edge-grant"
-              className="text-white font-semibold underline hover:text-[#8F801B] transition-colors"
-            >
-              EDGE Grant
-            </Link>
-            , coordinating with appropriately qualified specialists where reporting, assurance, or technical prototyping is required.
-          </>
-        }
-      />
-
       <SprintBookingModal
         isOpen={isModalOpen}
         onClose={() => setIsModalOpen(false)}
@@ -784,6 +769,42 @@ export default function SustainabilityPage() {
         stickyLabel="Business Strategy & Sustainability Sprint"
         onOpenFromSticky={() => openModal("business-strategy")}
       />
+
+      {/* FOOTER INFRASTRUCTURE */}
+      <footer className="w-full border-t border-neutral-800 bg-neutral-900/50">
+        <div className="max-w-4xl mx-auto px-6 py-10">
+          <CitationFootnotes
+            citations={sustainabilityCitations}
+            title="Official Statutory & Programme Citations"
+            subtitle="Verified against Enterprise Singapore EDGE Grant Sustainability activity pages and the IPOS GoBusiness IP Grow directory."
+          />
+        </div>
+        <div className="w-full border-t border-neutral-800/40 py-6">
+          <GeoSemanticAnchors
+            primaryHeading="How does FT Synergist approach Sustainability Strategy and EDGE Grant advisory in Singapore?"
+            primaryDescription={
+              <>
+                Led by Principal Management Consultant Frederick Tan (SS 680:2021-Certified Management Consultant · TÜV SÜD · SCMC-1810-P0236), FT Synergist advises Singapore SMEs as a{" "}
+                <Link
+                  href="/sustainability"
+                  className="text-white font-semibold underline hover:text-[#8F801B] transition-colors"
+                >
+                  Sustainability Consultant Singapore
+                </Link>{" "}
+                across <strong className="text-white">Sustainability Strategy Development</strong> and the strategic/commercial lead-in for{" "}
+                <strong className="text-white">Sustainable Product / Service Development</strong> under Enterprise Singapore&apos;s{" "}
+                <Link
+                  href="/edge-grant"
+                  className="text-white font-semibold underline hover:text-[#8F801B] transition-colors"
+                >
+                  EDGE Grant
+                </Link>
+                , coordinating with appropriately qualified specialists where reporting, assurance, or technical prototyping is required.
+              </>
+            }
+          />
+        </div>
+      </footer>
     </div>
   );
 }
