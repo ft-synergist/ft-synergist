@@ -73,17 +73,16 @@ export default function Home() {
 
           <div className="flex flex-wrap justify-center items-center gap-3 text-xs sm:text-sm text-gray-300 mb-8">
             <Link href="/edge-grant" className="bg-[#8F801B] hover:bg-[#A08d1e] text-white px-4 py-2 rounded-full border border-[#8F801B] transition-all font-bold shadow-md flex items-center gap-1.5">
-              <span>EDGE Grant 2026</span>
-              <span className="text-[10px] bg-black/40 text-yellow-300 px-1.5 py-0.5 rounded font-mono uppercase">New</span>
-            </Link>
-            <Link href="/internationalisation" className="bg-white/10 hover:bg-white/20 px-4 py-2 rounded-full border border-white/20 transition-colors font-medium">
-              Internationalisation (EDGE)
-            </Link>
-            <Link href="/franchise-consultant" className="bg-white/10 hover:bg-white/20 px-4 py-2 rounded-full border border-white/20 transition-colors font-medium">
-              Master Franchising
+              <span>EDGE Grant Support</span>
             </Link>
             <Link href="/ip-consultant" className="bg-white/10 hover:bg-white/20 px-4 py-2 rounded-full border border-white/20 transition-colors font-medium">
-              IP Strategy
+              IP Strategy &amp; Valuation
+            </Link>
+            <Link href="/internationalisation" className="bg-white/10 hover:bg-white/20 px-4 py-2 rounded-full border border-white/20 transition-colors font-medium">
+              Overseas Market Entry
+            </Link>
+            <Link href="/franchise-consultant" className="bg-white/10 hover:bg-white/20 px-4 py-2 rounded-full border border-white/20 transition-colors font-medium">
+              Franchise Development
             </Link>
           </div>
 
