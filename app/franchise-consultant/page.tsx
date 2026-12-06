@@ -23,7 +23,7 @@ const faqItems = [
     },
     {
         q: "Can I use Enterprise Singapore grants to co-fund franchise development?",
-        a: "Yes. Projects covering franchise architecture, operations manual standardization (SOPs), and master licensing can be co-funded under Enterprise Singapore's Enterprise Development Grant (EDG). For overseas franchise expansion into markets like Vietnam, Indonesia, or the Philippines, you can also leverage the Market Readiness Assistance (MRA) grant to co-fund overseas legal setup and partner matching."
+        a: "Yes. Following the cessation of legacy EDG and MRA on 29 September 2026, projects covering franchise architecture, business strategy, and IP management may qualify for up to 50% SME support (up to 30% non-SME) under Enterprise Singapore's EDGE Grant (Business Strategic Planning). For overseas franchise expansion into markets like Vietnam, Indonesia, or the Philippines, EDGE Internationalisation (Market Entry Setup and Identification of Potential Overseas Partnerships) supports up to 70% for SMEs (up to 50% non-SME), subject to the shared S$100,000 annual grant cap per company."
     },
     {
         q: "How do you ensure franchisees maintain brand standards in overseas markets?",
@@ -214,7 +214,7 @@ export default function FranchiseConsultantPage() {
                         1. Transform Your Business into a Multimarket Franchise
                     </h2>
                     <p className="text-gray-300 leading-relaxed text-base md:text-lg">
-                        Franchising represents the ultimate asset-light strategy for rapid market penetration and equity creation. <strong>Our proprietary scale-up frameworks use comprehensive operations manual standardization to achieve an average 50% reduction in system operational development time.</strong> By turning loose processes into rigid, replicable video-optimized Operational Kits, we achieve a <strong>30% reduction in franchise training intervals</strong>, ensuring maximum cross-border network consistency. Pair your franchise model with our <Link href="/mra-grant" className="text-white font-bold underline hover:text-[#8F801B]">MRA Grant Consultant</Link> advisory to de-risk overseas expansion into markets like Vietnam, Indonesia, and Australia.
+                        Franchising represents the ultimate asset-light strategy for rapid market penetration and equity creation. <strong>Our proprietary scale-up frameworks use comprehensive operations manual standardization to achieve an average 50% reduction in system operational development time.</strong> By turning loose processes into rigid, replicable video-optimized Operational Kits, we achieve a <strong>30% reduction in franchise training intervals</strong>, ensuring maximum cross-border network consistency. Pair your franchise model with our <Link href="/internationalisation" className="text-white font-bold underline hover:text-[#8F801B]">Internationalisation &amp; Market Entry</Link> advisory (under Enterprise Singapore&apos;s EDGE Grant, replacing legacy MRA) to de-risk overseas expansion into markets like Vietnam, Indonesia, and Australia.
                     </p>
                     <div className="pt-4 border-t border-white/10 mt-4 flex flex-col sm:flex-row gap-4 text-sm text-gray-300">
                         <div className="flex-1 bg-black/40 p-4 rounded-xl border border-white/5">
@@ -394,9 +394,9 @@ export default function FranchiseConsultantPage() {
 
                                 {openFaqIndex === index && (
                                     <div className="px-6 pb-6 text-sm md:text-base text-gray-300 leading-relaxed border-t border-white/5 pt-4">
-                                        {index === 1 ? (
+                                        {index === 3 ? (
                                             <>
-                                                Yes. Projects covering franchise architecture, operations manual standardization (SOPs), and master licensing can be co-funded under Enterprise Singapore&apos;s <Link href="/edg-grant" className="text-white font-bold underline hover:text-[#8F801B]">Enterprise Development Grant (EDG)</Link>. For overseas franchise expansion into markets like Vietnam, Indonesia, or the Philippines, you can also leverage the <Link href="/mra-grant" className="text-white font-bold underline hover:text-[#8F801B]">Market Readiness Assistance (MRA)</Link> grant to co-fund overseas legal setup and partner matching.
+                                                Yes. Following the cessation of legacy EDG and MRA on 29 September 2026, projects covering franchise architecture, business strategy, and IP management may qualify for up to 50% SME support (up to 30% non-SME) under Enterprise Singapore&apos;s <Link href="/edge-grant" className="text-white font-bold underline hover:text-[#8F801B]">EDGE Grant</Link> (Business Strategic Planning). For overseas franchise expansion into markets like Vietnam, Indonesia, or the Philippines, <Link href="/internationalisation" className="text-white font-bold underline hover:text-[#8F801B]">EDGE Internationalisation</Link> (Market Entry Setup and Identification of Potential Overseas Partnerships) supports up to 70% for SMEs (up to 50% non-SME), subject to the shared S$100,000 annual grant cap per company.
                                             </>
                                         ) : (
                                             item.a

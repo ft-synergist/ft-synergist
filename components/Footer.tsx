@@ -33,7 +33,7 @@ export function Footer() {
                             <li><Link href="/business-strategic-planning" className="text-sm text-gray-400 hover:text-[#8F801B] transition-colors">Business Strategic Planning</Link></li>
                             <li><Link href="/ip-consultant" className="text-sm text-gray-400 hover:text-[#8F801B] transition-colors">IP Strategy &amp; Advisory</Link></li>
                             <li><Link href="/strategic-brand-marketing-development" className="text-sm text-gray-400 hover:text-[#8F801B] transition-colors">Brand Strategy &amp; International Branding</Link></li>
-                            <li><Link href="/edg-grant#success-stories" className="text-sm text-gray-400 hover:text-[#8F801B] transition-colors">Success Stories</Link></li>
+                            <li><Link href="/insights/petale-tea-ip-growth-case-study" className="text-sm text-gray-400 hover:text-[#8F801B] transition-colors">Success Stories</Link></li>
                             <li><Link href="/sustainability" className="text-sm text-gray-400 hover:text-[#8F801B] transition-colors">Our Sustainability Impact</Link></li>
                             <li><Link href="/partnership" className="text-sm text-gray-400 hover:text-[#8F801B] transition-colors">Partnership Opportunity</Link></li>
                         </ul>
@@ -46,7 +46,7 @@ export function Footer() {
                             <li><Link href="/edge-grant" className="text-sm font-semibold text-[#C5A017] hover:text-white transition-colors">EDGE Grant 2026 (New)</Link></li>
                             <li><Link href="/insights/edg-mra-psg-vs-edge-comparison" className="text-sm text-gray-400 hover:text-[#8F801B] transition-colors">EDG vs MRA vs PSG vs EDGE</Link></li>
                             <li><Link href="/insights/what-happens-to-psg-after-september-2026" className="text-sm text-gray-400 hover:text-[#8F801B] transition-colors">PSG Transition Guide</Link></li>
-                            <li><Link href="/edg-grant" className="text-sm text-gray-400 hover:text-[#8F801B] transition-colors">Enterprise Development Grant (EDG)</Link></li>
+                            <li><Link href="/internationalisation" className="text-sm text-gray-400 hover:text-[#8F801B] transition-colors">Internationalisation &amp; Market Entry</Link></li>
                             <li><Link href="/insights" className="text-sm text-gray-400 hover:text-[#8F801B] transition-colors">Insights &amp; Whitepapers</Link></li>
                             <li><Link href="/events" className="text-sm text-gray-400 hover:text-[#8F801B] transition-colors">Events &amp; Panels</Link></li>
                         </ul>

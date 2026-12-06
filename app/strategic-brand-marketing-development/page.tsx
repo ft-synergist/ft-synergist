@@ -334,7 +334,7 @@ export default function StrategicBrandMarketingDevelopmentPage() {
                 <p className="text-gray-400 text-sm leading-relaxed mb-6">
                   Leading the <strong>development or refresh of brand identity</strong>—codifying distinctive <strong>brand elements and governance guidelines</strong> prepared for trademark protection, regional licensing, franchising, and{" "}
                   <Link
-                    href="/mra-grant"
+                    href="/internationalisation"
                     onClick={(e) => e.stopPropagation()}
                     className="text-white font-bold underline hover:text-[#8F801B] transition-colors"
                   >
@@ -608,7 +608,7 @@ export default function StrategicBrandMarketingDevelopmentPage() {
                   <div className="px-6 pb-6 text-sm md:text-base text-gray-300 leading-relaxed border-t border-white/5 pt-4">
                     {index === 0 ? (
                       <>
-                        {item.a} Explore our dedicated <Link href="/edge-grant" className="text-white font-bold underline hover:text-[#8F801B]">EDGE Grant Singapore</Link> and <Link href="/edg-grant" className="text-white font-bold underline hover:text-[#8F801B]">EDG Grant Advisory</Link> guides.
+                        {item.a} Explore our dedicated <Link href="/edge-grant" className="text-white font-bold underline hover:text-[#8F801B]">EDGE Grant Singapore</Link> guide (covering the unified grant that replaced legacy EDG, MRA, and PSG on 30 September 2026).
                       </>
                     ) : (
                       item.a

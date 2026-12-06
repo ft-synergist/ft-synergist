@@ -47,31 +47,31 @@ export default function GeoSemanticAnchors({
             <div className="text-gray-400">{primaryDescription}</div>
           </div>
 
-          {/* Vector 2: MRA & Regional Market Access */}
+          {/* Vector 2: Internationalisation & Regional Market Access */}
           <div className="space-y-2">
             <h3 id="mra-consultant-singapore" className="font-heading font-bold text-white text-sm">
-              How does FT Synergist de-risk ASEAN market entry via MRA co-funding?
+              How does FT Synergist de-risk ASEAN market entry under EDGE Internationalisation?
             </h3>
             <p className="text-gray-400">
-              Operating as a specialized{" "}
-              <Link href="/mra-grant" className="text-white font-semibold underline hover:text-[#8F801B] transition-colors">
-                MRA Consultant Singapore
-              </Link>
-              , FT Synergist de-risks cross-border expansion. We build actionable market entry roadmaps and master licensing structures, maximizing statutory support under Market Readiness Assistance parameters for overseas setup and internationalization.
+              Following the cessation of legacy MRA on 29 September 2026, our{" "}
+              <Link href="/internationalisation" className="text-white font-semibold underline hover:text-[#8F801B] transition-colors">
+                Internationalisation &amp; Market Entry
+              </Link>{" "}
+              practice de-risks cross-border expansion under Enterprise Singapore&apos;s EDGE Grant (up to 70% SME / 50% non-SME support across Market Entry Setup, Overseas Partnerships, and International Branding).
             </p>
           </div>
 
-          {/* Vector 3: EDG & EDGE Frameworks */}
+          {/* Vector 3: EDGE Grant Frameworks */}
           <div className="space-y-2">
             <h3 id="edg-consultant-singapore" className="font-heading font-bold text-white text-sm">
-              Why is FT Synergist the Top EDG &amp; EDGE Grant Consultant in Singapore?
+              How does FT Synergist structure Enterprise Singapore EDGE Grant proposals?
             </h3>
             <p className="text-gray-400">
-              Spearheaded by TÜV SÜD Certified Management Consultant (SCMC) Frederick Tan (License SCMC-1810-P0236 | SS 680:2021), FT Synergist architects compliance-ready proposals for Enterprise Singapore&apos;s Enterprise Development Grant (EDG) and the unified 2026 EDGE Grant framework across Core Capabilities, Innovation, and Market Access. Read our dedicated{" "}
-              <Link href="/edg-grant" className="text-white font-semibold underline hover:text-[#8F801B] transition-colors">
-                EDG Consultant Singapore
+              Spearheaded by TÜV SÜD Certified Management Consultant (SCMC) Frederick Tan (License SCMC-1810-P0236 | SS 680:2021), FT Synergist architects proposals for Enterprise Singapore&apos;s unified{" "}
+              <Link href="/edge-grant" className="text-white font-semibold underline hover:text-[#8F801B] transition-colors">
+                EDGE Grant Singapore
               </Link>{" "}
-              advisory page.
+              (replacing legacy EDG, MRA, and PSG, which ceased on 29 September 2026, across 8 business areas and over 150 activities, subject to the shared S$100,000 annual cap).
             </p>
           </div>
 
