@@ -1,7 +1,7 @@
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "The Direct-to-Consumer Paradox: Nike's DTC Lessons | FT Synergist",
+  title: "The Direct-to-Consumer Paradox: Nike's DTC Lessons",
   description: "Why aggressive DTC channel pivot eroded Nike's wholesale distribution and market valuation: Building defensible omnichannel moats for Singapore enterprises.",
   keywords: [
     "Nike DTC lessons",

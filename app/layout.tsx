@@ -44,6 +44,8 @@ export const metadata: Metadata = {
   metadataBase: new URL('https://www.ftsynergist.com'),
   title: {
     default: "FT Synergist | Singapore's Top Corporate Growth & Grant Consultancy",
+    // Next.js appends "| FT Synergist" to every child route's plain-string metadata.title.
+    // Child routes MUST omit "| FT Synergist" (or use { absolute: "..." }) to prevent duplication.
     template: "%s | FT Synergist"
   },
   description: "Singapore business consulting firm. SCMC certified management consultants for EDGE Grant (former EDG/MRA), franchise scaling, AI digitalisation & IP strategy.",

@@ -1,7 +1,7 @@
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Starting & Scaling in 2027 Through the IP Engine | FT Synergist",
+  title: "Starting & Scaling in 2027 Through the IP Engine",
   description:
     "How Singapore brands navigate 4 macroeconomic shocks by commercialising defensible, asset-light intellectual property. Benchmark LEGO, Charles & Keith, Eu Yan Sang (S$808M exit), and Banyan Group via the PCBC Model.",
   keywords: [

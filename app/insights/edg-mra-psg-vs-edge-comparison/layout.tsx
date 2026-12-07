@@ -1,7 +1,7 @@
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "EDG vs MRA vs PSG vs EDGE Grant: Side-by-Side Comparison | FT Synergist",
+  title: "EDG vs MRA vs PSG vs EDGE Grant: Side-by-Side Comparison",
   description: "Comprehensive side-by-side benchmark comparing Enterprise Singapore's legacy EDG, MRA, and PSG schemes against the unified EDGE Grant launching 30 September 2026.",
   keywords: [
     "EDG vs MRA vs PSG vs EDGE",

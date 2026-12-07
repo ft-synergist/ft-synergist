@@ -1,7 +1,7 @@
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "SME Business Continuity Plan (BCP) Singapore: Cloud, Energy & Supply Shocks | FT Synergist",
+  title: "SME Business Continuity Plan (BCP) Singapore: Cloud, Energy & Supply Shocks",
   description: "Why Business Continuity Planning (BCP) is not only for large corporations. Analysis of Singapore cloud outages, data-centre cooling failures, export bans, and 50% EDGE Grant ERM co-funding.",
   keywords: [
     "business continuity plan SME Singapore",

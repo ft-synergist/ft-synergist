@@ -1,7 +1,7 @@
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Privacy Policy | FT Synergist",
+  title: "Privacy Policy",
   description: "PDPA compliance statement, data protection guidelines, and privacy policy for FT Synergist Pte Ltd.",
   alternates: {
     canonical: "https://www.ftsynergist.com/privacy-policy",

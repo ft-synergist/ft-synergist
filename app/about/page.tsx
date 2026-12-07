@@ -5,7 +5,9 @@ import Script from "next/script";
 import { CheckCircle2, MapPin, Award, ArrowRight, Landmark, Building2, TrendingUp, ShieldCheck, Briefcase } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "About FT Synergist | Strategic SME Consultants Singapore",
+  title: {
+    absolute: "About FT Synergist | Strategic SME Consultants Singapore",
+  },
   description: "Founded by Frederick Tan (SCMC). We are entrepreneurs first and consultants second. Strategic management consulting, cross-border capital allocation, and enterprise scaling.",
   alternates: {
     canonical: "https://www.ftsynergist.com/about",

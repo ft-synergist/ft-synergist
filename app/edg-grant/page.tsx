@@ -2,7 +2,7 @@ import { Metadata } from "next";
 import ClientEDGPage from "@/components/ClientEDGPage";
 
 export const metadata: Metadata = {
-  title: "EDG Grant Consultant Singapore | Certified SCMC Management Advisory | FT Synergist",
+  title: "EDG Grant Consultant Singapore | Certified SCMC Management Advisory",
   description: "Enterprise Singapore EDG grant consultant. TÜV SÜD certified SCMC management consultant (SCMC-1810-P0236) helping Singapore SMEs secure qualifying EDG grant co-funding.",
   keywords: [
     "EDG consultant",

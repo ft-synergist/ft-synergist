@@ -1,7 +1,7 @@
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "The RTS Link Paradox & Singapore Retail Defense Strategy | FT Synergist",
+  title: "The RTS Link Paradox & Singapore Retail Defense Strategy",
   description: "Countering S$2.1B revenue leakage from the Johor-Singapore RTS Link: suburban REIT portfolio optimization, experiential retailing, and JS-SEZ operational twinning.",
   keywords: [
     "RTS Link Singapore retail defense",

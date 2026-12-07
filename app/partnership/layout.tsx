@@ -1,7 +1,7 @@
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-    title: "Partnership Opportunities | Scale Your Consulting Practice | FT Synergist",
+    title: "Partnership Opportunities | Scale Your Consulting Practice",
     description: "Partner with FT Synergist to transform your consulting practice. Access proprietary frameworks, institutional compliance tools, and high-value deal flow.",
     keywords: [
         "Consulting Partnership",

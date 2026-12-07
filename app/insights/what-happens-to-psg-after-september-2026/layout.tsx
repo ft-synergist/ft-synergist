@@ -1,7 +1,7 @@
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "What Happens to PSG After September 2026? SME Transition Guide | FT Synergist",
+  title: "What Happens to PSG After September 2026? SME Transition Guide",
   description: "PSG ceases 29 September 2026. Discover how the Productivity Solutions Grant folds into the unified EDGE Grant, what the S$30,000 sub-cap means, and action steps for Singapore SMEs.",
   keywords: [
     "Productivity Solutions Grant PSG EDGE",

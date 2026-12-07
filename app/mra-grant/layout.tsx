@@ -1,7 +1,7 @@
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-    title: "MRA Grant Consultant Singapore | ASEAN Market Entry Advisory | FT Synergist",
+    title: "MRA Grant Consultant Singapore | ASEAN Market Entry Advisory",
     description: "Accelerate overseas expansion with Singapore's premier MRA market entry consultants. Strategic feasibility studies, overseas business matching, and cross-border licensing under EnterpriseSG MRA support.",
     keywords: [
         "MRA consultant Singapore",

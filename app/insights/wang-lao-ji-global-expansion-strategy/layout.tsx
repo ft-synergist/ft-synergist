@@ -1,7 +1,7 @@
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Wang Lao Ji Global Expansion: 5 Scaling Lessons for SMEs | FT Synergist",
+  title: "Wang Lao Ji Global Expansion: 5 Scaling Lessons for SMEs",
   description: "How a 197-year heritage herbal tea brand scaled globally across 150+ countries: Why localization beats translation and the PCBC framework explained.",
   keywords: [
     "Wang Lao Ji global expansion",

@@ -1,7 +1,7 @@
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "EDG Grant Eligibility Guide: Qualifying Criteria & Project Scopes | FT Synergist",
+  title: "EDG Grant Eligibility Guide: Qualifying Criteria & Project Scopes",
   description: "Enterprise Singapore EDG grant eligibility framework: Qualifying requirements, 30% local shareholding criteria, Core Capabilities, Innovation, and Market Access scopes.",
   keywords: [
     "EDG grant eligibility",

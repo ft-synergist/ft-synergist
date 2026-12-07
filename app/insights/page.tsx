@@ -5,7 +5,7 @@ import { ArrowRight } from "lucide-react";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Strategic Insights | FT Synergist",
+  title: "Strategic Insights",
   description: "Market-defining research, grant frameworks, and operational roadmaps for Singaporean enterprises.",
   alternates: {
     canonical: "https://www.ftsynergist.com/insights",

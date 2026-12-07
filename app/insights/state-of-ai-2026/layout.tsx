@@ -1,7 +1,7 @@
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "State of AI in Southeast Asia 2026: Enterprise Adoption | FT Synergist",
+  title: "State of AI in Southeast Asia 2026: Enterprise Adoption",
   description: "Proprietary market intelligence examining enterprise AI workflows, automated agentic pipelines, and IMDA regulatory compliance across Singapore and ASEAN.",
   keywords: [
     "State of AI Southeast Asia",

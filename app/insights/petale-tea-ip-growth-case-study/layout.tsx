@@ -1,7 +1,7 @@
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Unlocking Intangible Assets: Grow Your Business by 400% | FT Synergist",
+  title: "Unlocking Intangible Assets: Grow Your Business by 400%",
   description: "Inside Pétale Tea's IP journey presented at IPOS IP Week: How unbundling intangible assets and asset-light licensing unlocked 400% enterprise growth.",
   keywords: [
     "IP growth case study",

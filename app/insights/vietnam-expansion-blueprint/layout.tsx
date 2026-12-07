@@ -1,7 +1,7 @@
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Navigating the Singapore-Vietnam Expansion Blueprint | FT Synergist",
+  title: "Navigating the Singapore-Vietnam Expansion Blueprint",
   description: "Dismantling regulatory, tax, and supply-chain complexities in Vietnam via PCBC and DVF frameworks. Cross-border market expansion guide for Singapore enterprises.",
   keywords: [
     "Singapore Vietnam expansion",
