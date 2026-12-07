@@ -238,7 +238,7 @@ hurdles = [
     (
         "1. Prime Mall REIT Rents",
         "Major REIT landlords command steep base rents, service",
-        "charges & reinstatement rules; thin margins choke on 5%-8%.",
+        "charges & reinstatement rules; thin margins choke on 3%-7%.",
         "Prove 12-24 month payback AFTER royalties & marketing",
         "levies - never on pre-royalty flagship P&L.",
     ),
@@ -407,7 +407,7 @@ grey_card_left_red(
     "Phase 1: Stress-Test P&L & Simplify Labour",
     [
         "[B]Layer Realistic Franchise Costs on Actual P&L:",
-        "- Ongoing royalties: 5%-8% of gross revenue",
+        "- Ongoing royalties: 3%-7% of gross revenue (by sector)",
         "- Marketing fund levy: 1%-3% of gross revenue",
         "- Singapore REIT mall rents + PWM wage escalations",
         "",
@@ -908,7 +908,7 @@ grey_card_left_red(
     "Your Immediate 90-Day Pre-2027 Action Plan",
     [
         "[R]Days 1-15: Franchise-Readiness & P&L Audit",
-        "Run the 4-question gut check; model 5%-8% royalties",
+        "Run the 4-question gut check; model 3%-7% royalties",
         "+ 1%-3% levy against actual REIT rent & PWM payroll.",
         "[R]Days 16-30: IPOS & ASEAN Trademark Audit",
         "Audit registrable marks and isolate trade secrets.",

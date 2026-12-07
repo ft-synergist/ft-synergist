@@ -26,6 +26,11 @@ const nextConfig = {
         permanent: true,
       },
       {
+        source: '/insights/how-to-franchise-your-business-in-singapore-2027-blueprint',
+        destination: '/insights/how-to-franchise-your-business-in-singapore',
+        statusCode: 301,
+      },
+      {
         source: '/services/strategic-brand-and-market-development',
         destination: '/strategic-brand-marketing-development', // ◄─── Fixed: routes brand legacy slug to brand pillar
         permanent: true,

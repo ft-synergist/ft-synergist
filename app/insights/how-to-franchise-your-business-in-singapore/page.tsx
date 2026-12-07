@@ -5,11 +5,8 @@ import Link from "next/link";
 import {
   ArrowRight,
   Download,
-  ExternalLink,
   CheckCircle2,
   Circle,
-  Plus,
-  Minus,
   FileText,
   Calendar,
   BookOpen,
@@ -22,12 +19,9 @@ import {
 import { SprintBookingModal } from "@/components/pillar/SprintBookingModal";
 import { SprintKey } from "@/components/pillar/sprintConfig";
 import CitationFootnotes, { type CitationItem } from "@/app/components/CitationFootnotes";
-import GeoSemanticAnchors from "@/app/components/GeoSemanticAnchors";
 
 const PDF_DOWNLOAD_URL =
   "/ft-synergist-franchise-your-business-singapore-2027-blueprint.pdf";
-const FRANCHISE_SG_ARTICLE_URL =
-  "https://www.franchise.sg/insights/how-to-franchise-your-business-in-singapore-2027-blueprint";
 
 const tocSections = [
   { id: "key-takeaways", label: "Key Takeaways (BLUF)" },
@@ -72,7 +66,7 @@ const hurdlesTable = [
   {
     hurdle: "1. Prime Mall Rents & Overheads",
     reality:
-      "Major REIT landlords (such as CapitaLand or Frasers) charge high base rents, service fees, and strict reinstatement costs. Thin margins disappear once a 5%–8% royalty is added.",
+      "Major REIT landlords (such as CapitaLand or Frasers) charge high base rents, service fees, and strict reinstatement costs. Thin margins disappear once a 3%–7% royalty (depending on sector) is added.",
     designFix:
       "Prove your outlet still pays back its startup cost in 12–24 months AFTER deducting royalties and marketing levies—not before.",
   },
@@ -111,7 +105,7 @@ const roadmapRows = [
     quarter: "Q1 2027 (Months 1–3)",
     phase: "Phase 1 & 2: Economics, IPOS & Grant Scoping",
     deliverables:
-      "Model P&L after 5%–8% royalties + 1%–3% levy + REIT rents; target 12–24m payback. File IPOS trade marks (and priority ASEAN filings). Scope EDGE Grant before starting work or paying deposits.",
+      "Model P&L after 3%–7% royalties (depending on sector) + 1%–3% levy + REIT rents; target 12–24m payback. File IPOS trade marks (and priority ASEAN filings). Scope EDGE Grant before starting work or paying deposits.",
   },
   {
     quarter: "Q2 2027 (Months 4–6)",
@@ -285,34 +279,27 @@ const faqItems = [
 const citations: CitationItem[] = [
   {
     id: 1,
-    label: "Franchise.sg — Companion Practitioner Feature (Live 22 Dec 2026)",
-    context:
-      "How to Franchise Your Business in Singapore (2027 Blueprint): A Practitioner's Playbook on Unit Economics, IP, EDGE Grants & AI, authored by Frederick Tan.",
-    url: FRANCHISE_SG_ARTICLE_URL,
-  },
-  {
-    id: 2,
     label: "Enterprise Singapore — EDGE Grant",
     context:
       "Unified grant effective 30 September 2026 across 8 business areas and over 150 activities; up to 50% SME (Business Strategic Planning) / up to 70% SME (Internationalisation); shared S$100,000 annual cap refreshed 1 April; applicant-only BGP Corppass submission.",
     url: "https://www.enterprisesg.gov.sg/financial-support/edge-grant",
   },
   {
-    id: 3,
+    id: 2,
     label: "IPOS GoBusiness IP Grow Directory",
     context:
       "FT Synergist Pte Ltd listed under Branding Strategy, Innovation Consultancy, IP Brokerage and Licensing, and IP Strategy Consulting.",
     url: "https://www.gobusiness.gov.sg/ip-grow/",
   },
   {
-    id: 4,
+    id: 3,
     label: "Competition and Consumer Commission of Singapore (CCCS)",
     context:
       "Competition Act 2004 guidance on vertical agreements and Resale Price Maintenance (RPM) rules applicable to independent franchise networks.",
     url: "https://www.cccs.gov.sg/",
   },
   {
-    id: 5,
+    id: 4,
     label: "Franchising and Licensing Association (FLA) Singapore",
     context:
       "Voluntary FLA Singapore Code of Ethics and Franchising & Licensing Asia (FLAsia) 2027 (8–10 Sept 2027, Marina Bay Sands).",
@@ -348,10 +335,9 @@ const DownloadGate = ({
       email: formData.get("email") as string,
       company: formData.get("company") as string,
       reportName:
-        "How to Franchise Your Business in Singapore (2027 Blueprint) — 15-Slide Boardroom PDF",
+        "How to Franchise Your Business in Singapore (2027 Guide) — 15-Slide Boardroom PDF",
       consent: true,
-      pagePath:
-        "/insights/how-to-franchise-your-business-in-singapore-2027-blueprint",
+      pagePath: "/insights/how-to-franchise-your-business-in-singapore",
     };
 
     try {
@@ -376,10 +362,9 @@ const DownloadGate = ({
         win.gtag("event", "lead_form_submit", {
           event_category: "lead_generation",
           event_label:
-            "How to Franchise Your Business in Singapore (2027 Blueprint) 15-Slide Deck",
+            "How to Franchise Your Business in Singapore (2027 Guide) 15-Slide Deck",
           lead_type: "pdf_download",
-          page_path:
-            "/insights/how-to-franchise-your-business-in-singapore-2027-blueprint",
+          page_path: "/insights/how-to-franchise-your-business-in-singapore",
         });
       }
 
@@ -485,8 +470,7 @@ const DownloadGate = ({
 const articleSchema = {
   "@context": "https://schema.org",
   "@type": "Article",
-  headline:
-    "How to Franchise Your Business in Singapore (2027 Blueprint): A Plain-English Playbook on Unit Economics, IP, EDGE Grants & AI",
+  headline: "How to Franchise Your Business in Singapore (2027 Guide)",
   description:
     "Plain-English 2027 Singapore franchising guide by Frederick Tan: unit economics, IPOS trade marks, legal traps, EDGE Grants, AI guardrails & 15-slide PDF.",
   author: {
@@ -507,8 +491,7 @@ const articleSchema = {
   },
   datePublished: "2026-12-01",
   dateModified: "2026-12-07",
-  url: "https://www.ftsynergist.com/insights/how-to-franchise-your-business-in-singapore-2027-blueprint",
-  isBasedOn: FRANCHISE_SG_ARTICLE_URL,
+  url: "https://www.ftsynergist.com/insights/how-to-franchise-your-business-in-singapore",
 };
 
 const faqSchema = {
@@ -543,15 +526,14 @@ const breadcrumbSchema = {
     {
       "@type": "ListItem",
       position: 3,
-      name: "How to Franchise Your Business in Singapore (2027 Blueprint)",
-      item: "https://www.ftsynergist.com/insights/how-to-franchise-your-business-in-singapore-2027-blueprint",
+      name: "How to Franchise Your Business in Singapore (2027 Guide)",
+      item: "https://www.ftsynergist.com/insights/how-to-franchise-your-business-in-singapore",
     },
   ],
 };
 
-export default function Franchise2027BlueprintInsightPage() {
+export default function FranchiseSingaporeGuidePage() {
   const [checkedIds, setCheckedIds] = useState<string[]>([]);
-  const [openFaqIndex, setOpenFaqIndex] = useState<number | null>(0);
   const [isDownloadOpen, setIsDownloadOpen] = useState(false);
   const [isSprintOpen, setIsSprintOpen] = useState(false);
   const [selectedService, setSelectedService] =
@@ -580,14 +562,14 @@ export default function Franchise2027BlueprintInsightPage() {
   const openSprintModal = (preset: SprintKey = "franchise-licensing") => {
     setSelectedService(preset);
     setIsSprintOpen(true);
-    trackLead("franchise_2027_blueprint_sprint_click");
+    trackLead("franchise_2027_guide_sprint_click");
   };
 
   const score = checkedIds.length;
   const readinessVerdict =
     score === 4
       ? {
-          badge: "4 / 4 · Ready for Q1 2027 Blueprint Build",
+          badge: "4 / 4 · Ready for Q1 2027 Guide Build",
           tone: "bg-emerald-50 border-emerald-200 text-emerald-950",
           summary:
             "Your business shows the core operational, demand, and HQ conditions needed to begin unit-economics stress-testing, IPOS trade mark filings, and EDGE Grant scoping before committing vendor deposits.",
@@ -621,7 +603,7 @@ export default function Franchise2027BlueprintInsightPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
       />
 
-      {/* 1. EDITORIAL HEADER BAND (McKinsey / Goldman Sachs Clarity) */}
+      {/* 1. EDITORIAL HEADER BAND */}
       <header className="bg-slate-50 border-b border-slate-200">
         <div className="max-w-7xl mx-auto px-6 py-12 lg:py-16">
           <nav
@@ -637,23 +619,19 @@ export default function Franchise2027BlueprintInsightPage() {
             </Link>
             <ChevronRight className="h-3.5 w-3.5" />
             <span className="text-slate-800 font-medium">
-              2027 Singapore Franchising Blueprint
+              How to Franchise Your Business in Singapore (2027 Guide)
             </span>
           </nav>
 
           <div className="max-w-4xl space-y-5">
             <div className="flex flex-wrap items-center gap-3">
               <span className="text-xs font-bold uppercase tracking-widest text-[#8F801B]">
-                Franchisor Blueprint &amp; Expansion Strategy
-              </span>
-              <span className="text-slate-300">·</span>
-              <span className="text-xs font-semibold uppercase tracking-wider text-slate-600">
-                Companion Guide to Franchise.sg Feature (Live 22 Dec 2026)
+                Franchisor Guide &amp; Expansion Strategy
               </span>
             </div>
 
             <h1 className="font-serif text-3xl sm:text-5xl font-bold text-slate-950 tracking-tight leading-[1.15]">
-              How to Franchise Your Business in Singapore: A Plain-English 2027 Blueprint
+              How to Franchise Your Business in Singapore (2027 Guide)
             </h1>
 
             <p className="text-lg sm:text-xl text-slate-600 leading-relaxed max-w-3xl">
@@ -725,7 +703,7 @@ export default function Franchise2027BlueprintInsightPage() {
                 <strong className="text-slate-950">Test profits after fees, not before:</strong>{" "}
                 Your unit model should still pay back a franchisee&apos;s investment in{" "}
                 <strong className="text-slate-950">12–24 months</strong> after deducting{" "}
-                <strong className="text-slate-950">3%–7% royalties</strong>, a{" "}
+                <strong className="text-slate-950">3%–7% royalties (depending on sector)</strong>, a{" "}
                 <strong className="text-slate-950">1%–3% marketing levy</strong>, REIT mall rents, and PWM wages.
               </li>
               <li>
@@ -764,7 +742,14 @@ export default function Franchise2027BlueprintInsightPage() {
               &ldquo;Running a great business and running a great franchise are two completely different professions. When you run one outlet, your customer is the consumer. When you become a franchisor, your customer is the franchisee—and your product is a repeatable, profitable business system.&rdquo;
             </blockquote>
             <p>
-              If you plan to franchise in <strong>2027</strong>, you do not need thick theory. You need a realistic sequence designed around Singapore&apos;s actual market constraints.
+              If you plan to franchise in <strong>2027</strong>, you do not need thick theory. You need a realistic sequence designed around Singapore&apos;s actual market constraints—the same sequence we walk founders through in our{" "}
+              <Link
+                href="/franchise-consultant"
+                className="font-semibold text-[#8F801B] underline hover:text-slate-950"
+              >
+                Singapore franchise consulting practice
+              </Link>
+              .
             </p>
           </section>
 
@@ -801,6 +786,31 @@ export default function Franchise2027BlueprintInsightPage() {
                 </tbody>
               </table>
             </div>
+
+            <p className="text-sm sm:text-base text-slate-600 leading-relaxed">
+              Addressing these five constraints connects three disciplines from the start: commercial{" "}
+              <Link
+                href="/franchise-consultant"
+                className="font-semibold text-[#8F801B] underline hover:text-slate-950"
+              >
+                franchise system architecture
+              </Link>
+              {" "}and unit economics,{" "}
+              <Link
+                href="/ip-consultant"
+                className="font-semibold text-[#8F801B] underline hover:text-slate-950"
+              >
+                IP strategy and trade mark protection
+              </Link>
+              , and{" "}
+              <Link
+                href="/internationalisation"
+                className="font-semibold text-[#8F801B] underline hover:text-slate-950"
+              >
+                ASEAN internationalisation readiness
+              </Link>{" "}
+              once domestic outlet spacing tightens.
+            </p>
           </section>
 
           {/* SECTION 3: INTERACTIVE 4-QUESTION READINESS SELF-CHECK */}
@@ -953,13 +963,14 @@ export default function Franchise2027BlueprintInsightPage() {
               5. How Are Singapore Franchise Fees Priced in 2027—and Which 4 Legal Traps Catch Founders?
             </h2>
             <p>
-              Before hiring lawyers to draft agreements, align your commercial terms with realistic 2027 Singapore market norms. Over-pricing royalties starves early franchisees; under-pricing starves your HQ support team.
+              Before hiring lawyers to draft agreements, align your commercial terms with realistic 2027 Singapore market norms (across sectors, ongoing royalties generally sit within{" "}
+              <strong>3%–7% depending on sector</strong>). Over-pricing royalties starves early franchisees; under-pricing starves your HQ support team.
             </p>
 
             {/* Visual Horizontal Range Chart */}
             <figure className="bg-slate-50 border border-slate-200 rounded-xl p-5 sm:p-6 space-y-4">
               <h3 className="text-sm font-bold text-slate-950 uppercase tracking-wider">
-                2027 Singapore Franchise Fee &amp; Royalty Benchmarks
+                2027 Singapore Franchise Fee &amp; Royalty Benchmarks (3%–7% Depending on Sector)
               </h3>
               <div className="space-y-4">
                 {feeBenchmarks.map((fee) => (
@@ -1103,33 +1114,19 @@ export default function Franchise2027BlueprintInsightPage() {
                 8. Frequently Asked Questions (2027 Singapore Franchisors)
               </h2>
               <div className="space-y-3">
-                {faqItems.map((item, idx) => {
-                  const isOpen = openFaqIndex === idx;
-                  return (
-                    <div
-                      key={item.q}
-                      className="border border-slate-200 rounded-xl overflow-hidden bg-white"
-                    >
-                      <button
-                        type="button"
-                        onClick={() => setOpenFaqIndex(isOpen ? null : idx)}
-                        className="w-full flex items-center justify-between gap-4 p-5 text-left font-semibold text-slate-950 text-sm sm:text-base hover:bg-slate-50 transition-colors cursor-pointer"
-                      >
-                        <span>{item.q}</span>
-                        {isOpen ? (
-                          <Minus className="h-4 w-4 text-[#8F801B] shrink-0" />
-                        ) : (
-                          <Plus className="h-4 w-4 text-slate-400 shrink-0" />
-                        )}
-                      </button>
-                      {isOpen && (
-                        <div className="px-5 pb-5 pt-1 text-sm text-slate-600 leading-relaxed border-t border-slate-100">
-                          {item.a}
-                        </div>
-                      )}
-                    </div>
-                  );
-                })}
+                {faqItems.map((item) => (
+                  <div
+                    key={item.q}
+                    className="border border-slate-200 rounded-xl p-5 sm:p-6 bg-white space-y-2"
+                  >
+                    <h3 className="font-semibold text-slate-950 text-base">
+                      {item.q}
+                    </h3>
+                    <p className="text-sm text-slate-600 leading-relaxed">
+                      {item.a}
+                    </p>
+                  </div>
+                ))}
               </div>
             </div>
 
@@ -1140,7 +1137,7 @@ export default function Franchise2027BlueprintInsightPage() {
                 <span>Methodology &amp; Verification Basis</span>
               </div>
               <p className="text-slate-600 leading-relaxed">
-                This blueprint synthesises FT Synergist&apos;s practitioner experience building and scaling franchise networks alongside statutory programme parameters verified against Enterprise Singapore&apos;s official EDGE Grant documentation (23 Nov 2026 lock), the IPOS GoBusiness IP Grow IA/IP taxonomy (16 Nov 2026 lock), CCCS Competition Act 2004 guidance, and FLA Singapore governance standards. Fee and royalty ranges represent illustrative Singapore SME market benchmarks rather than guaranteed returns.
+                This guide synthesises FT Synergist&apos;s practitioner experience building and scaling franchise networks alongside statutory programme parameters verified against Enterprise Singapore&apos;s official EDGE Grant documentation (23 Nov 2026 lock), the IPOS GoBusiness IP Grow IA/IP taxonomy (16 Nov 2026 lock), CCCS Competition Act 2004 guidance, and FLA Singapore governance standards. Fee and royalty ranges represent illustrative Singapore SME market benchmarks rather than guaranteed returns.
               </p>
             </div>
 
@@ -1246,15 +1243,6 @@ export default function Franchise2027BlueprintInsightPage() {
               <Download className="h-4 w-4" />
               Download 15-Slide PDF
             </button>
-            <a
-              href={FRANCHISE_SG_ARTICLE_URL}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-1.5 text-xs text-slate-300 hover:text-white underline pt-1"
-            >
-              Companion Feature on Franchise.sg (22 Dec)
-              <ExternalLink className="h-3 w-3" />
-            </a>
           </div>
 
           {/* Related FT Synergist Pillar Pages */}
@@ -1318,46 +1306,8 @@ export default function Franchise2027BlueprintInsightPage() {
         <div className="max-w-4xl mx-auto px-6 py-10">
           <CitationFootnotes
             citations={citations}
-            title="Official Statutory, Programme & Companion Citations"
-            subtitle="Verified against Enterprise Singapore EDGE Grant documentation, IPOS GoBusiness IP Grow, CCCS, FLA Singapore, and Frederick Tan's Franchise.sg feature."
-          />
-        </div>
-        <div className="w-full border-t border-neutral-800/40 py-6">
-          <GeoSemanticAnchors
-            primaryHeading="How does FT Synergist structure franchise systems and ASEAN master franchising under EDGE?"
-            primaryDescription={
-              <>
-                Led by Principal Management Consultant Frederick Tan (SS 680:2021-Certified Management Consultant · TÜV SÜD · SCMC-1810-P0236), FT Synergist advises Singapore SMEs across{" "}
-                <Link
-                  href="/franchise-consultant"
-                  className="text-white font-semibold underline hover:text-[#8F801B] transition-colors"
-                >
-                  Franchise Consultancy Singapore
-                </Link>
-                ,{" "}
-                <Link
-                  href="/ip-consultant"
-                  className="text-white font-semibold underline hover:text-[#8F801B] transition-colors"
-                >
-                  IP Strategy &amp; Licensing
-                </Link>
-                , and{" "}
-                <Link
-                  href="/internationalisation"
-                  className="text-white font-semibold underline hover:text-[#8F801B] transition-colors"
-                >
-                  ASEAN Internationalisation
-                </Link>
-                —aligned with Enterprise Singapore&apos;s unified{" "}
-                <Link
-                  href="/edge-grant"
-                  className="text-white font-semibold underline hover:text-[#8F801B] transition-colors"
-                >
-                  EDGE Grant
-                </Link>{" "}
-                (up to 50% SME Business Strategic Planning / up to 70% SME Internationalisation).
-              </>
-            }
+            title="Official Statutory & Programme Citations"
+            subtitle="Verified against Enterprise Singapore EDGE Grant documentation, IPOS GoBusiness IP Grow, CCCS, and FLA Singapore."
           />
         </div>
       </footer>
