@@ -1,29 +1,18 @@
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title:
-    "How to Franchise Your Business in Singapore (2027 Blueprint) | 15-Slide Executive Deck",
+  title: "How to Franchise Your Business in Singapore (2027 Blueprint)",
   description:
-    "Download Frederick Tan's 15-slide 2027 Singapore franchising blueprint: unit economics, IPOS trademarks, Competition Act traps, EDGE Grant co-funding & AI guardrails.",
-  keywords: [
-    "how to franchise a business in Singapore",
-    "franchise consultant Singapore",
-    "Singapore franchising blueprint 2027",
-    "EDGE Grant franchise consulting Singapore",
-    "IPOS trademark franchise Singapore",
-    "FLAsia 2027 Marina Bay Sands",
-    "AI in franchising Singapore",
-    "ASEAN master franchise Singapore",
-  ],
+    "Plain-English 2027 Singapore franchising guide by Frederick Tan: unit economics, IPOS trade marks, legal traps, EDGE Grants, AI guardrails & 15-slide PDF.",
   alternates: {
     canonical:
       "https://www.ftsynergist.com/insights/how-to-franchise-your-business-in-singapore-2027-blueprint",
   },
   openGraph: {
     title:
-      "How to Franchise Your Business in Singapore (2027 Blueprint) | 15-Slide Executive Deck | FT Synergist",
+      "How to Franchise Your Business in Singapore (2027 Blueprint) | FT Synergist",
     description:
-      "Companion 15-slide executive briefing deck to Frederick Tan's Franchise.sg feature (22 Dec 2026): unit economics, IPOS IP protection, EDGE Grants, and AI guardrails.",
+      "Plain-English 2027 Singapore franchising guide by Frederick Tan: unit economics, IPOS trade marks, legal traps, EDGE Grants, AI guardrails & 15-slide PDF.",
     url: "https://www.ftsynergist.com/insights/how-to-franchise-your-business-in-singapore-2027-blueprint",
     siteName: "FT Synergist",
     locale: "en_SG",
