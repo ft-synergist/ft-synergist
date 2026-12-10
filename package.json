@@ -4,8 +4,9 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "next build --webpack && node scripts/verify-seo-titles.mjs",
-    "verify:seo": "node scripts/verify-seo-titles.mjs",
+    "build": "next build --webpack && node scripts/verify-seo-gates.mjs",
+    "verify:seo": "node scripts/verify-seo-gates.mjs",
+    "gsc:ingest": "node scripts/gsc-ingest.mjs",
     "start": "next start",
     "lint": "eslint"
   },

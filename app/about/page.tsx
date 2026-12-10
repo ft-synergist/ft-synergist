@@ -137,7 +137,7 @@ export default function AboutPage() {
             <div className="w-full md:w-2/3">
               <div className="inline-block px-4 py-1.5 mb-6 border border-[#C5A017]/30 rounded-full bg-[#C5A017]/10">
                 <span className="text-sm font-bold text-[#C5A017] uppercase tracking-wider">
-                  The Founder's Reality
+                  The Founder&apos;s Reality
                 </span>
               </div>
 
@@ -151,23 +151,23 @@ export default function AboutPage() {
                 className="bg-[#f8f9fa] text-[#333] p-8 md:p-10 rounded border-l-[5px] border-[#0f3460] shadow-lg"
               >
                 <h3 className="text-[#0f3460] font-bold text-xl md:text-2xl mb-6 font-sans leading-tight">
-                  The Founder's Note: Accelerating 100 Entrepreneurs to Impact 100 Million Lives in Asia.
+                  The Founder&apos;s Note: Accelerating 100 Entrepreneurs to Impact 100 Million Lives in Asia.
                 </h3>
 
                 <p className="text-base md:text-lg leading-relaxed mb-6">
-                  "I left the derivatives industry to start an education brand in China because I believed it was the most direct way to give back to society. Later, I took on the challenge of scaling <strong>Adam Khoo Learning Centre</strong> into Indonesia, and subsequently Vietnam and Cambodia.
+                  &ldquo;I left the derivatives industry to start an education brand in China because I believed it was the most direct way to give back to society. Later, I took on the challenge of scaling <strong>Adam Khoo Learning Centre</strong> into Indonesia, and subsequently Vietnam and Cambodia.
                 </p>
 
                 <p className="text-lg md:text-xl leading-relaxed font-bold text-black mb-6">
-                  We didn't need cash. We needed a market entry roadmap.
+                  We didn&apos;t need cash. We needed a market entry roadmap.
                 </p>
 
                 <p className="text-base md:text-lg leading-relaxed mb-6">
-                  Money without strategy just accelerates chaos. That is why when business owners come to me asking for 'the max <Link href="/edge-grant" className="text-[#0f3460] font-bold underline decoration-2 hover:text-[#C5A017] transition-colors">EDGE grant</Link>,' I often tell them to pause. If you cannot explain your 3-year plan on a napkin, the grant won't save you—it will drown you.
+                  Money without strategy just accelerates chaos. That is why when business owners come to me asking for &lsquo;the max <Link href="/edge-grant" className="text-[#0f3460] font-bold underline decoration-2 hover:text-[#C5A017] transition-colors">EDGE grant</Link>,&rsquo; I often tell them to pause. If you cannot explain your 3-year plan on a napkin, the grant won&apos;t save you—it will drown you.
                 </p>
 
                 <p className="text-base md:text-lg leading-relaxed mb-8">
-                  At FT Synergist, we are <strong>entrepreneurs first and consultants second</strong>. We build the strategic roadmap I wish I had 20 years ago."
+                  At FT Synergist, we are <strong>entrepreneurs first and consultants second</strong>. We build the strategic roadmap I wish I had 20 years ago.&rdquo;
                 </p>
 
                 <div className="border-t border-gray-300 pt-6">
@@ -328,7 +328,7 @@ export default function AboutPage() {
               href="/contact"
               className="inline-flex items-center justify-center bg-black text-white px-8 py-4 rounded-lg font-bold hover:scale-105 transition-transform"
             >
-              Speak to a Consultant
+              Book a 60-Minute Strategy Sprint
             </Link>
             <Link
               href="/edge-grant"

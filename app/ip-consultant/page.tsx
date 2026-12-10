@@ -14,8 +14,7 @@ import {
     Building2,
     Scale,
     Calendar,
-    Plus,
-    Minus,
+    ChevronDown,
     Users,
     Briefcase,
     Sparkles,
@@ -104,7 +103,6 @@ const faqItems = [
 export default function IPConsultantPage() {
     const [showStickyBar, setShowStickyBar] = useState(false);
     const [mounted, setMounted] = useState(false);
-    const [openFaqIndex, setOpenFaqIndex] = useState<number | null>(0);
 
     const IPOS_FORMSG_URL = "https://form.gov.sg/6969e61868c5d3bca23af091";
 
@@ -124,11 +122,15 @@ export default function IPConsultantPage() {
     }, []);
 
     const trackLead = () => {
-        if (typeof window !== "undefined" && (window as any).gtag) {
-            (window as any).gtag("event", "generate_lead", {
-                event_category: "engagement",
-                event_label: "ip_sprint_booking_click",
-                value: 1,
+        const win = typeof window !== "undefined"
+            ? (window as Window & { gtag?: (...args: unknown[]) => void })
+            : undefined;
+        if (win?.gtag) {
+            win.gtag("event", "ipgrow_platform_click", {
+                event_category: "ipgrow_acquisition",
+                event_label: "ip_consultant_formsg_diagnostic",
+                source_page: "/ip-consultant",
+                destination: "ipgrow_formsg",
             });
         }
     };
@@ -937,30 +939,22 @@ export default function IPConsultantPage() {
 
                     <div className="space-y-4">
                         {faqItems.map((item, index) => (
-                            <div
+                            <details
                                 key={index}
-                                className="bg-[#121212] border border-white/10 rounded-xl overflow-hidden transition-all duration-200 hover:border-[#8F801B]/50"
+                                open={index === 0}
+                                className="group bg-[#121212] border border-white/10 rounded-xl overflow-hidden transition-all duration-200 hover:border-[#8F801B]/50"
                             >
-                                <button
-                                    onClick={() => setOpenFaqIndex(openFaqIndex === index ? null : index)}
-                                    className="w-full flex items-center justify-between p-6 text-left focus:outline-none cursor-pointer"
-                                >
+                                <summary className="w-full flex items-center justify-between p-6 text-left focus:outline-none cursor-pointer list-none [&::-webkit-details-marker]:hidden">
                                     <span className="text-white font-semibold text-base md:text-lg pr-4 leading-snug">
                                         {item.q}
                                     </span>
-                                    {openFaqIndex === index ? (
-                                        <Minus className="h-5 w-5 flex-shrink-0 text-[#8F801B]" />
-                                    ) : (
-                                        <Plus className="h-5 w-5 flex-shrink-0 text-gray-400" />
-                                    )}
-                                </button>
+                                    <ChevronDown className="h-5 w-5 flex-shrink-0 text-[#8F801B] transition-transform duration-200 group-open:rotate-180" />
+                                </summary>
 
-                                {openFaqIndex === index && (
-                                    <div className="px-6 pb-6 text-sm md:text-base text-gray-300 leading-relaxed border-t border-white/5 pt-4">
-                                        {item.a}
-                                    </div>
-                                )}
-                            </div>
+                                <div className="px-6 pb-6 text-sm md:text-base text-gray-300 leading-relaxed border-t border-white/5 pt-4">
+                                    {item.a}
+                                </div>
+                            </details>
                         ))}
                     </div>
                 </section>

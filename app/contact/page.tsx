@@ -30,9 +30,17 @@ export default function ContactPage() {
         // 1. Mark form as submitted
         setIsFormSubmitted(true);
 
-        // 2. Wrap window.open in setTimeout to bypass aggressive popup blockers
+        // 2. Track separated website sprint conversion & launch Google Calendar
         const targetUrl = calendarUrls[formData.service];
         if (typeof window !== "undefined") {
+            const win = window as Window & { gtag?: (...args: unknown[]) => void };
+            if (win.gtag) {
+                win.gtag("event", "website_sprint_calendar_launch", {
+                    event_category: "website_conversion",
+                    sprint_type: formData.service,
+                    source_page: "/contact",
+                });
+            }
             setTimeout(() => {
                 window.open(targetUrl, '_blank', 'noopener,noreferrer');
             }, 150);

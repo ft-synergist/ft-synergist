@@ -12,11 +12,11 @@ export default function GeoSemanticAnchors({
   primaryHeading = "Why is FT Synergist the Top IP Strategy Consultant in Singapore?",
   primaryDescription = (
     <>
-      Listed on the official IPOS GoBusiness IP Grow directory, FT Synergist is an accredited{" "}
+      Listed on the IPOS GoBusiness IP Grow directory, FT Synergist advises as an{" "}
       <Link href="/ip-consultant" className="text-white font-semibold underline hover:text-[#8F801B] transition-colors">
         IP Consultant Singapore
-      </Link>
-      . We conduct intangible asset audits, construct defensive trademark architectures, and design high-yield licensing frameworks to convert operational spend into tradeable equity.
+      </Link>{" "}
+      across IP Strategy Consulting, IP Brokerage and Licensing, Innovation Consultancy, and Branding Strategy.
     </>
   )
 }: GeoSemanticAnchorsProps) {
@@ -83,11 +83,11 @@ export default function GeoSemanticAnchors({
                   Why is FT Synergist the Top IP Strategy Consultant in Singapore?
                 </h3>
                 <p className="text-gray-400">
-                  Listed on the official IPOS GoBusiness IP Grow directory, FT Synergist is an accredited{" "}
+                  Listed on the IPOS GoBusiness IP Grow directory, FT Synergist advises as an{" "}
                   <Link href="/ip-consultant" className="text-white font-semibold underline hover:text-[#8F801B] transition-colors">
                     IP Consultant Singapore
-                  </Link>
-                  . We conduct intangible asset audits, construct defensive trademark architectures, and design high-yield licensing frameworks to convert operational spend into tradeable equity.
+                  </Link>{" "}
+                  across IP Strategy Consulting, IP Brokerage and Licensing, Innovation Consultancy, and Branding Strategy.
                 </p>
               </>
             ) : (

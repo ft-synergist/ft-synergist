@@ -1,0 +1,64 @@
+{
+  "/": [
+    "FT Synergist",
+    "Singapore",
+    "business consulting",
+    "EDG",
+    "MRA",
+    "franchise scaling",
+    "AI digitalisation",
+    "sustainability"
+  ],
+  "/edge-grant": [
+    "EDGE Grant",
+    "Singapore",
+    "50%",
+    "70%",
+    "S$100,000",
+    "BGP",
+    "SCMC-1810-P0236"
+  ],
+  "/ip-consultant": [
+    "IP Consultant Singapore",
+    "IP Strategy Consulting",
+    "patents",
+    "trademarks",
+    "intangible assets",
+    "valuation",
+    "licensing",
+    "SCMC-1810-P0236",
+    "EDGE grant"
+  ],
+  "/franchise-consultant": [
+    "Franchise Consultant Singapore",
+    "Master Licensing",
+    "SOP",
+    "SCMC-1810-P0236",
+    "ASEAN"
+  ],
+  "/internationalisation": [
+    "Internationalisation Consultant Singapore",
+    "EDGE Grant",
+    "70%",
+    "MRA",
+    "market entry"
+  ],
+  "/strategic-brand-marketing-development": [
+    "Brand Consultant Singapore",
+    "Brand Strategy",
+    "International Branding",
+    "EDGE"
+  ],
+  "/ai-digitalisation": [
+    "AI Digitalisation Consultant Singapore",
+    "AI",
+    "automation",
+    "EDGE"
+  ],
+  "/sustainability": [
+    "Sustainability Consultant Singapore",
+    "ESG strategy",
+    "SS 680:2021",
+    "EDGE Grant"
+  ]
+}

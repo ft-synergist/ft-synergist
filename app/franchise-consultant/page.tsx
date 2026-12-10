@@ -274,7 +274,7 @@ export default function FranchiseConsultantPage() {
                                 <ShieldCheck className="h-8 w-8 text-[#8F801B] mb-4 group-hover:scale-110 transition-transform" />
                                 <h3 className="font-heading font-bold text-white text-lg mb-2">Franchise IP Protection</h3>
                                 <p className="text-gray-400 text-sm leading-relaxed mb-6">
-                                    We assess legal filing landscaping to secure absolute trademark legitimacy under the official <Link href="/ip-consultant" onClick={(e) => e.stopPropagation()} className="text-white font-bold underline hover:text-[#8F801B]">IPOS GoBusiness framework</Link>. We act as an accredited service provider to ensure your IP registration aligns seamlessly with statutory requirements.
+                                    We assess legal filing landscaping to support trade mark legitimacy under the official <Link href="/ip-consultant" onClick={(e) => e.stopPropagation()} className="text-white font-bold underline hover:text-[#8F801B]">IPOS GoBusiness framework</Link>. Listed on the IPOS GoBusiness IP Grow directory across IP Strategy Consulting and IP Brokerage and Licensing, we align your commercial IP strategy alongside qualified registered trade mark agents.
                                 </p>
                             </div>
                             <span className="text-xs font-bold uppercase tracking-wider text-[#8F801B] group-hover:underline inline-flex items-center">

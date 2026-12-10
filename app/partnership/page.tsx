@@ -146,12 +146,12 @@ export default function PartnershipPage() {
                             rel="noopener noreferrer"
                             className="inline-flex items-center gap-1.5 text-xs text-[#8F801B] hover:text-white transition-colors font-semibold underline"
                         >
-                            <span>Recognised IP Expert under IPOS&apos;s IP Grow programme</span>
+                            <span>Listed on the IPOS GoBusiness IP Grow directory</span>
                             <ExternalLink className="h-3 w-3" />
                         </a>
                     </div>
                     <p className="text-base md:text-lg leading-relaxed text-gray-200 font-medium">
-                        The Global Partner Network is spearheaded by <strong>FT Synergist</strong>, led by Frederick Tan, <strong>Principal Management Consultant</strong>, a TÜV SÜD Certified Management Consultant (SCMC-1810-P0236) and a <a href="https://ipgrow.gobusiness.gov.sg/service-provider-directory/ft-synergist-pte-ltd" target="_blank" rel="noopener noreferrer" className="text-white font-bold underline hover:text-[#8F801B]">Recognised IP Expert under IPOS&apos;s IP Grow programme</a>. Drawing upon two decades of cross-border enterprise advisory across Singapore, Jakarta, Surabaya, and Ho Chi Minh City, we empower independent consulting practices with institutional methodologies.
+                        The Global Partner Network is spearheaded by <strong>FT Synergist</strong>, led by Frederick Tan, <strong>Principal Management Consultant</strong>, a TÜV SÜD Certified Management Consultant (SCMC-1810-P0236) and listed on the <a href="https://ipgrow.gobusiness.gov.sg/service-provider-directory/ft-synergist-pte-ltd" target="_blank" rel="noopener noreferrer" className="text-white font-bold underline hover:text-[#8F801B]">IPOS GoBusiness IP Grow directory</a>. Drawing upon two decades of cross-border enterprise advisory across Singapore, Jakarta, Surabaya, and Ho Chi Minh City, we empower independent consulting practices with institutional methodologies.
                     </p>
                 </div>
 
@@ -281,7 +281,7 @@ export default function PartnershipPage() {
                             Singapore Regulatory Moat &amp; IPOS GoBusiness Directory Alignment
                         </h3>
                         <p className="text-gray-300 text-base leading-relaxed">
-                            Capability building frameworks must align with statutory rigor. FT Synergist is explicitly listed in the official government <a href="https://ipgrow.gobusiness.gov.sg/service-provider-directory/ft-synergist-pte-ltd#ia-ip-services" target="_blank" rel="noopener noreferrer" className="text-white font-bold underline hover:text-[#8F801B] inline-flex items-center gap-1">IPOS GoBusiness Service Provider Directory <ExternalLink className="h-3 w-3" /></a> for Intellectual Property Strategy and Legal Commercialisation Compliance. Led by Principal Management Consultant Frederick Tan (TÜV SÜD SCMC License <strong>SCMC-1810-P0236</strong>), our methodologies ensure your clients withstand sovereign grant audits, cross-border M&amp;A due diligence, and capital allocations.
+                            Capability building frameworks must align with statutory rigor. FT Synergist is explicitly listed on the official government <a href="https://ipgrow.gobusiness.gov.sg/service-provider-directory/ft-synergist-pte-ltd#ia-ip-services" target="_blank" rel="noopener noreferrer" className="text-white font-bold underline hover:text-[#8F801B] inline-flex items-center gap-1">IPOS GoBusiness IP Grow Directory <ExternalLink className="h-3 w-3" /></a> across Branding Strategy, Innovation Consultancy, IP Brokerage and Licensing, and IP Strategy Consulting. Led by Principal Management Consultant Frederick Tan (TÜV SÜD SCMC License <strong>SCMC-1810-P0236</strong>), our methodologies ensure your clients withstand sovereign grant audits, cross-border M&amp;A due diligence, and capital allocations.
                         </p>
 
                         {/* Partner Advisory Feature */}

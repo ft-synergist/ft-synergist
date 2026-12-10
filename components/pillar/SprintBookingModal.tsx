@@ -37,6 +37,14 @@ export function SprintBookingModal({
     e.preventDefault();
     const targetUrl = LOCKED_CALENDAR_URLS[selectedService];
     if (typeof window !== "undefined") {
+      const win = window as Window & { gtag?: (...args: unknown[]) => void };
+      if (win.gtag) {
+        win.gtag("event", "website_sprint_calendar_launch", {
+          event_category: "website_conversion",
+          sprint_type: selectedService,
+          source_page: window.location.pathname,
+        });
+      }
       setTimeout(() => {
         window.open(targetUrl, "_blank", "noopener,noreferrer");
       }, 150);
