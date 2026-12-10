@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Script from "next/script";
-import { Jost, Inter } from "next/font/google";
+import localFont from "next/font/local";
 import "./globals.css";
 
 // 1. SAFE COMPONENTS & PROVIDERS IMPORTS
@@ -10,18 +10,18 @@ import { SiteWidgets } from "@/components/SiteWidgets";
 import { ConsentProvider } from "@/components/providers/ConsentProvider";
 import { PersonaModalProvider } from "@/components/providers/PersonaModalProvider";
 
-// 2. FONT OPTIMIZATION: Option A (Jost Display + Inter Body)
-const jost = Jost({
-  subsets: ["latin"],
+// 2. FONT OPTIMIZATION: Self-hosted local variable WOFF2 (hermetic builds, zero Google Fonts network dependency)
+const jost = localFont({
+  src: "./fonts/jost-latin.woff2",
   variable: "--font-jost",
-  weight: ["600", "700", "800"],
+  weight: "600 800",
   display: "swap",
 });
 
-const inter = Inter({
-  subsets: ["latin"],
+const inter = localFont({
+  src: "./fonts/inter-latin.woff2",
   variable: "--font-inter",
-  weight: ["400", "500", "600"],
+  weight: "400 600",
   display: "swap",
 });
 

@@ -1,12 +1,13 @@
 #!/usr/bin/env node
 /**
- * 5-Gate SEO, Compliance & SSR Parity Verifier for FT Synergist
+ * 6-Gate SEO, Compliance, SSR Parity & Hermetic Build Verifier for FT Synergist
  *
  * Gate 1: Title & Brand Guard (rendered static HTML + child route sources for dynamic SSR routes)
  * Gate 2: AGENTS.md §6 Protected-Keyword Guard (config/protected-keywords.json vs rendered <title>+<meta description>)
  * Gate 3: AGENTS.md §7 & §9 IPOS & Identity Compliance Guard across ALL rendered routes
  * Gate 4: SSR FAQ <-> FAQPage JSON-LD Parity Ratchet Guard (prevents unmounted FAQ answers)
  * Gate 5: Sunset Redirect-Hop Link Guard (/edg-grant, /mra-grant)
+ * Gate 6: Hermetic Font Build Guard (forbids next/font/google imports so builds never fetch Google Fonts CDN)
  */
 
 import fs from "node:fs";
@@ -15,6 +16,7 @@ import path from "node:path";
 const ROOT = process.cwd();
 const NEXT_APP_DIR = path.join(ROOT, ".next", "server", "app");
 const APP_SRC_DIR = path.join(ROOT, "app");
+const COMPONENTS_SRC_DIR = path.join(ROOT, "components");
 const PROTECTED_KEYWORDS_PATH = path.join(ROOT, "config", "protected-keywords.json");
 
 const BRAND = "ft synergist";
@@ -375,9 +377,24 @@ function runAllGates() {
     }
   }
 
+  // Gate 6: Hermetic Font Build Guard (forbids network-dependent next/font/google imports)
+  const uiCodeFiles = [
+    ...walkFiles(APP_SRC_DIR, (_, name) => /\.(?:ts|tsx)$/.test(name)),
+    ...walkFiles(COMPONENTS_SRC_DIR, (_, name) => /\.(?:ts|tsx)$/.test(name)),
+  ];
+  for (const file of uiCodeFiles) {
+    const src = fs.readFileSync(file, "utf8");
+    if (/from\s+["']next\/font\/google["']/.test(src)) {
+      errors.push(
+        `[GATE 6 HERMETIC FONTS] ${path.relative(ROOT, file)}: imports next/font/google (use next/font/local with app/fonts/*.woff2 so Vercel builds never depend on Google Fonts CDN).`
+      );
+    }
+  }
+
   return {
     htmlCount: htmlFiles.length,
     srcCount: sourceFiles.length,
+    uiFileCount: uiCodeFiles.length,
     protectedRouteCount: Object.keys(protectedConfig).length,
     errors,
     warnings,
@@ -399,5 +416,5 @@ if (result.errors.length > 0) {
 }
 
 console.log(
-  `[verify-seo-gates] OK: Passed all 5 gates across ${result.htmlCount} static HTML pages, ${result.srcCount} child route sources, and ${result.protectedRouteCount} §6 protected-keyword routes (0 failures).`
+  `[verify-seo-gates] OK: Passed all 6 gates across ${result.htmlCount} static HTML pages, ${result.srcCount} child route sources, ${result.uiFileCount} UI files, and ${result.protectedRouteCount} §6 protected-keyword routes (0 failures).`
 );
